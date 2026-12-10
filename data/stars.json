@@ -1,6 +1,6 @@
 {
   "repo": "lexmount/moli",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "timeline",
   "samples": [
     {
@@ -489,7 +489,11 @@
     },
     {
       "date": "2026-12-09",
-      "stars": 25032
+      "stars": 25035
+    },
+    {
+      "date": "2026-12-10",
+      "stars": 25036
     }
   ]
 }
